@@ -1,7 +1,7 @@
 # Linux
 
 <div style="text-align: center;">
-	<img src="../img/linux.png" alt="GNU Linux Logo"/>
+	<img src="https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/environment_setup/img/" alt="GNU Linux Logo"/>
 </div>
 
 ## Docker

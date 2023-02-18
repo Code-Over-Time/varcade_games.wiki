@@ -1,7 +1,7 @@
 # Windows
 
 <div style="text-align: center;">
-    <img src="../img/windows.png" alt="MS Windows Logo"/>
+    <img src="https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/environment_setup/img/windows.png" alt="MS Windows Logo"/>
 </div>
 
 To get your Windows environment we will do three things:

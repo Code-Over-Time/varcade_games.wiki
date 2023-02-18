@@ -1,6 +1,6 @@
 # Introduction
 
-![screen shot of Varcade Games processes running in a terminal](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/environment_setup/img/)
+![screen shot of Varcade Games processes running in a terminal](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/environment_setup/img/vcg_ps.png)
 
 
 A Varcade Games development stack can be set up on Windows, Linux or MacOS. 

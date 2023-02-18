@@ -1,7 +1,7 @@
 # OSX
 
 <div style="text-align: center;">
-    <img src="../img/apple.png" alt="Apple Logo"/>
+    <img src="https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/environment_setup/img/apple.png" alt="Apple Logo"/>
 </div>
 
 ## Docker
