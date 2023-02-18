@@ -242,7 +242,7 @@ We're telling Phaser to increase the `x` coordinate until it's value is equal to
 
 It looks something like this when laid out on a labelled axis:
 
-![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/coordinate_system.png/img/tween_character.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/tween_character.png)
 
 In our example the Aruka's initial coordinates are:
 
