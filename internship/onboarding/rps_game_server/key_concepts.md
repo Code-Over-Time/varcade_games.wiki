@@ -22,7 +22,7 @@ This time I've simplified them so that there are no Varcade Games components or 
 
 ### Creating a game
 
-![Screenshot of character stats UI from the game](img/create_game_flow.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/create_game_flow.png)
 
 Take a moment to digest that image.
 
@@ -56,7 +56,7 @@ Once they do that, they need to sit and wait for another player to join.
 
 ### Joining a game
 
-![Join game flow diagram](img/join_game_flow.png)
+![Join game flow diagram](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/join_game_flow.png)
 
 The join game flow is quite similar, except the first thing the player has to do is get a list of available games to join. Once they have that list they can ask the server join one of them (the server may say no, if for example the game has already reached max capacity).
 

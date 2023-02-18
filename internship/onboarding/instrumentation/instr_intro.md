@@ -8,7 +8,7 @@ We need to put in place some automated monitoring systems so that we can forget 
 
 ## Prometheus & Grafana
 
-![Grafana logo](img/grafana_logo.png)
+![Grafana logo](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_logo.png)
 
 We will be using two open source products in order to monitor and alert on our backend services.
 

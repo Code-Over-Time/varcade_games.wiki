@@ -12,13 +12,13 @@ Select `Multiplayer` mode from the main menu and you will see a text box appear 
 
 Now you should have the option to create a game:  
 
-![Screenshot of character stats UI from the game](img/rpsa_standalone_matchmaker.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/rpsa_standalone_matchmaker.png)
 
 Enter a game ID (again, any valid string will do - I went with 'test') then hit 'Create game'.
 
 Once you've done this the game client should change scene over to the character selection scene. Select a character and you should see this:
 
-![Screenshot of character stats UI from the game](img/rpsa_matchmaker_waiting.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/rpsa_matchmaker_waiting.png)
 
 We're halfway there...
 
@@ -30,7 +30,7 @@ Select `Multiplayer` mode, just like before, and enter a different User id.
 
 Once you submit your user id you should see a list of available games to join under 'Active Games':
 
-![Screenshot of character stats UI from the game](img/rpsa_matchmaker_join.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/rpsa_matchmaker_join.png)
 
 Click the join link to join the game. This should cause the client to transition to the character select scene.
 
@@ -38,7 +38,7 @@ Once you select your character, both clients should update and show the VS scene
 
 Here I have set up two browser windows side by side so I can play against myself:
 
-![Screenshot of character stats UI from the game](img/rpsa_vs_battle.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/rpsa_vs_battle.png)
 
 Give it a try! 
 

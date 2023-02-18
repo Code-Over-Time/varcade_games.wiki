@@ -1,4 +1,4 @@
-![Screenshot of player stats UI from the game portal](img/vcg_stats_ui.png)
+![Screenshot of player stats UI from the game portal](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/backend/img/vcg_stats_ui.png)
 
 We have reached the final service on our whirlwind tour of Varcade Games.
 
@@ -14,7 +14,7 @@ In this section we'll check out a interesting aspects of the Stats Tracker and a
 
 ## High Level View
 
-![Screenshot of character stats UI from the game](img/stats_tracker_structure.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/backend/img/stats_tracker_structure.png)
 
 This hopefully all makes sense given the fact that the Stats Tracker works much the same way as the Matchmaker.
 

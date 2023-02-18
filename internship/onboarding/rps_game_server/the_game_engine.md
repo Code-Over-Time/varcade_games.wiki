@@ -4,7 +4,7 @@ The `MultiPlayerGame` class in `game_server/game_handler.js` is what creates and
 
 ### The gameplay
 
-![User flow sequence diagram](img/game_play_flow.png)
+![User flow sequence diagram](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/game_play_flow.png)
 
 
 ***

@@ -10,7 +10,7 @@ The following diagram shows what happens when a game is created and then the cre
 
 Take a moment to study this image before proceeding to the explanation of each step:
 
-![Screenshot of character stats UI from the game](img/create_game_flow.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/backend/img/create_game_flow.png)
 
 Ok there's quite a lot going on there so let's break it down and look at it step by step.
 
@@ -99,7 +99,7 @@ That's it for game creation. Next let's look at what happens when a player joins
 
 Having been through the 'create game' flow, hopefully this one is a lot easier to understand.
 
-![Screenshot of character stats UI from the game](img/join_game_flow.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/backend/img/join_game_flow.png)
 
 Let's break this one down too and think about some of the details.
 

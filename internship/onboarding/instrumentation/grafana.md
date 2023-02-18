@@ -15,7 +15,7 @@ Why not try pointing your browser at `localhost:9090` and `localhost:3000` to se
 
 On `9090` you will see a basic interface with some text fields and buttons.
 
-![Prometheus interface](img/prometheus.png)
+![Prometheus interface](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/prometheus.png)
 
 We're actually going to completely ignore this interface - but it's good that it's there, it means Prometheus is up and running.
 
@@ -25,7 +25,7 @@ We're actually going to completely ignore this interface - but it's good that it
 
 When you connect to `localhost:3030` you should be greeted by a screen that looks something like this (you will be running whatever the latest version is so the UI might change):
 
-![Grafana login](img/grafana_login.png)
+![Grafana login](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_login.png)
 
 You can log in with username `admin` and password `password`. This password is set in `build_tools/grafana/config.monitoring`.
 
@@ -33,12 +33,12 @@ Once we can log in we need to tell Grafana where is can find Prometheus so that 
 
 So we need to add a data source. On the left hand side of the Grafana interface there is a cog icon:
 
-![Grafana homepage](img/grafana_home.png)
+![Grafana homepage](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_home.png)
 
 Click this icon to access the configuration options. Under the `Data Sources` heading select `Add Data Source` and select Prometheus from the list of options:
 
 
-![Grafana data sources UI](img/grafana_prometheus_source.png)
+![Grafana data sources UI](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_prometheus_source.png)
 
 Next you will have the option to specify some options. There are three that we care about:
 
@@ -60,7 +60,7 @@ HTTP Method should be set to `Get`
 
 Your options should look something like this:
 
-![Grafana Prometheus integration settings](img/grafana_prometheus_settings.png)
+![Grafana Prometheus integration settings](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_prometheus_settings.png)
 
 Hit the `Save and Test` button. It should turn green if everything went as expected.
 
@@ -76,11 +76,11 @@ I have created a dashboard that you can use to get started.
 
 First of all open up the `Dashboards` menu option and select `Manage`:
 
-![Grafana dashboard menu option](img/grafana_dashboard.png)
+![Grafana dashboard menu option](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_dashboard.png)
 
 Which should display a screen that looks like this:
 
-![Grafana manage dashboards UI](img/dash_manage.png)
+![Grafana manage dashboards UI](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/dash_manage.png)
 
 On the right hand side of the screen is an `Import` button.
 
@@ -90,7 +90,7 @@ The file you need to upload is in `build_tools/grafana` and is called `vcg_grafa
 
 Once that's done you should be presented with a screen that looks something like this:
 
-![Grafana Varcade Games metrics dashboard](img/grafana_vcg_dashboard.png)
+![Grafana Varcade Games metrics dashboard](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_vcg_dashboard.png)
 
 This view is showing you the last 15 minutes worth of activity on your system, so if you haven't been using it then nothing will show up here.
 
@@ -98,7 +98,7 @@ Try opening up your local Varcade games at `localhost:8002` and clicking around 
 
 Once you do that you will see more activity:
 
-![Grafana Varcade Games metrics dashboard](img/grafana_dash_activity.png)
+![Grafana Varcade Games metrics dashboard](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/instrumentation/img/grafana_dash_activity.png)
 
 Have a read through some of the metrics. We're mostly interested in tracking things like:
 

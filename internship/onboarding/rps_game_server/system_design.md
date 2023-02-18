@@ -2,7 +2,7 @@ The game server doesn't actually have all that much code.
 
 The game engine is a separate library that is shared between client and server, so the server doesn't need to worry about gameplay really. What it needs to do is create games and listen for player interactions and send messages back and forth between the server and the game client. That's the server's main priority.
 
-![User flow sequence diagram](img/multi_player_game_flow.png)
+![User flow sequence diagram](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/multi_player_game_flow.png)
 
 There are a couple of important points here. Note that the game code can tell the Varcade Games portal to open the matchmaker UI. The matchmaker can then create a game on the matchmaker server. To create a game the matchmaker server needs to send a request to the game server. Once it has successfully created the game on the game server, it will be able to give a URL and token to the game portal. This URL and Token are what is needed to connect to the game server, so the game portal passes them over to the game code.
 
@@ -12,7 +12,7 @@ At this point the matchmaker's work is done, and from this point on all of the c
 
 The diagram below shows some of the layers and interaction you will find in the server code.
 
-![Diagram of various RPS server components](img/rpsa_server_design.png)
+![Diagram of various RPS server components](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/rpsa_server_design.png)
 
 
 !!!Note
@@ -109,7 +109,7 @@ When a player connects to a game server a token is supplied. The game server can
 
 ### Joining a game
 
-![User flow sequence diagram](img/join_game_flow.png)
+![User flow sequence diagram](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game_server/img/join_game_flow.png)
 
 We do this because game IDs are shared with the Game Portal client, so nefarious players could potentially connect to games directly without going through the matchmaker.
 
