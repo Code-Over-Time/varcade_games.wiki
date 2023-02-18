@@ -1,4 +1,4 @@
-  - # [Code Over Time](./Home)
+  - ## [Code Over Time](./Home)
   - [Curriculum](./curriculum)
   - Software Engineering Internship
     - [Overview](./internship)
