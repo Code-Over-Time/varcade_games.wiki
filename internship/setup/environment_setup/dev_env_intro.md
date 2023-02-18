@@ -16,9 +16,9 @@ If you are running Windows we will actually set up a kind of Linux on your machi
 
 Follow the guide for whichever OS you are using to get setup:
 
-* [Linux](../linux/)
-* [Windows](../windows/)
-* [OSX](../osx/)
+* [Linux](linux)
+* [Windows](windows)
+* [OSX](osx)
 
 !!! info
     If you've already got Docker set up and you know what you're doing you can skip straight to the [Testing your setup page](../testing_your_setup/).

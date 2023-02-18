@@ -20,11 +20,8 @@ All of the content is online and you will need to download and install a number 
 
 ### Time
 
-There are no shortcuts to learning how to program a computer, you will need to put in the time. It's also worth remembering that an hour per day is far more valuable than one 5 hour marathon session per week. Consistency is key.
+In general, the more time you spend coding the better. But whatever you can manage, remember that an hour per day is far more valuable than one 5 hour marathon session per week. Consistency is key.
 
-It's worth thinking about your motivations now. If you are looking to learn enough about coding to get a well paid job as quickly as possible then Code Over Time is not for you. 
-
-If, on the other hand, you want to learn how to build software and are willing to put in the time - then this is definitely the right place for you.
 
 ## Reading Material
 

@@ -59,8 +59,6 @@ Everything you need to be a well-rounded engineer.
 
 ### Open Source
 
-![Github icon](https://github.com/Code-Over-Time/website/blob/main/docs/img/github.png)
-
 This project is 100% free and open source. 
 
 There are detailed READMEs in the repo that explain how everything works. 
