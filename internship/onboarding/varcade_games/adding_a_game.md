@@ -6,7 +6,7 @@ You should be greeted by a login page. Use the credentials that you provided in 
 
 Once logged in you should see a menu that looks like this:
 
-![Varcade Games Admin panel](/img/admin_panel.png)
+![Varcade Games Admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/admin_panel.png)
 
 Click the `add` link under the `GAMES` category. 
 
