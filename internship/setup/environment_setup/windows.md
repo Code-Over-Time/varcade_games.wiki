@@ -86,5 +86,5 @@ You will also need a [Github](https://github.com/) account - so if you haven't g
 
 That's it for the installation part - most of our software dependencies are now sorted. 
 
-To test that it's all working properly head over to [the guide for doing that](../testing_your_setup/).
+To test that it's all working properly head over to [the guide for doing that](testing_your_setup).
 

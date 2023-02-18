@@ -30,5 +30,5 @@ You should see some output that looks like this:
 git version 2.31.1
 ```
 
-That's about it. Let's test our setup - head over to [the guide for doing that](../testing_your_setup/).
+That's about it. Let's test our setup - head over to [the guide for doing that](testing_your_setup).
   

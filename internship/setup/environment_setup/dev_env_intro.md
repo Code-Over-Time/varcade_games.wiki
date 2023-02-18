@@ -22,7 +22,7 @@ Follow the guide for whichever OS you are using to get setup:
 * [OSX](osx)
 
 !!! info
-    If you've already got Docker set up and you know what you're doing you can skip straight to the [Testing your setup page](../testing_your_setup/).
+    If you've already got Docker set up and you know what you're doing you can skip straight to the [Testing your setup page](testing_your_setup).
 
 !!! info
     Technically I should say GNU/Linux and not Linux when referring to this operating system - but this isn't the time or place to get into that.
