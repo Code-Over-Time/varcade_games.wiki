@@ -59,11 +59,11 @@ Everything you need to be a well-rounded engineer.
 
 ![Github icon](https://github.com/Code-Over-Time/website/blob/main/docs/img/github.png)
 
-This project is 100% free and open source. All the code is [available on Github](https://github.com/Code-Over-Time/varcade_games). 
+This project is 100% free and open source. 
 
-There are detailed READMEs there that explain how everything works. 
+There are detailed READMEs in the repo that explain how everything works. 
 
-And of course there is this website that aims to guide you through the process of become confident enough to work on such a project.
+And of course there is this wiki that aims to guide you through the process of become confident enough to work on such a project.
 
 ## Who is Code Over Time for?
 
