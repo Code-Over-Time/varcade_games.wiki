@@ -1,4 +1,6 @@
-## What is Code Over Time?
+## Code Over Time
+
+### What is Code Over Time?
 
 Code Over Time is all about software engineering. It’s about building production ready software that can be maintained and extended over time.
 
