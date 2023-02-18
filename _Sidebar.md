@@ -1,4 +1,4 @@
-  - [Welcome](index.md)
+  - [Welcome](/)
   - [Curriculum](curriculum.md)
   - Software Engineering Internship
     - [Overview](internship/internship.md)
