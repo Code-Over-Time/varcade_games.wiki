@@ -3,7 +3,7 @@
   - Software Engineering Internship
     - [Overview](./internship.md)
     - Getting Set Up
-      - [Introduction] (./setup_index.md)
+      - [Introduction](./setup_index)
       - Dev Environment
         - [Overview](./env_intro.md)
         - [Linux](./linux.md)
