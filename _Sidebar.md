@@ -22,7 +22,8 @@
     - [Adding a game](setup_adding_a_game)
   - [Next Steps](setup_next_steps)
 
--[Onboarding](onboarding_intro)
+### Onboarding
+- [Introduction](onboarding_intro)
   - [Varcade Games](intro_client)
     - [System Architecture](system_architecture)
     - [Reverse Engineering](reverse_engineering)
