@@ -11,7 +11,7 @@
 ### Getting Set Up
     
 - [Introduction](./setup_index)
-  - [Dev Environment](./env_intro)
+  - [Dev Environment](./dev_env_intro)
     - [Linux](./linux)
     - [Windows](./windows)
     - [OSX](./osx)
