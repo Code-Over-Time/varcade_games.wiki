@@ -36,6 +36,6 @@ In our case we track interesting stats like 'how many times does a player select
 
 ## Redis Streams
 
-Both of these services are built on top of an in-memory database system called Redis. More specifically, we're using [Redis Streams](https://redis.io/topics/streams-intro){:target="_blank"}.
+Both of these services are built on top of an in-memory database system called Redis. More specifically, we're using [Redis Streams](https://redis.io/topics/streams-intro).
 
 It's worth having a look at the Redis docs and getting a sense of what it is before continuing with this section as both of our backend services rely heavily on Redis.
