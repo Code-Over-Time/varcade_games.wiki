@@ -41,7 +41,7 @@
     - [Game Design](game_design)
   - [The Game Server](gs_intro)
     - [Playing with Others](playing_with_others)
-    - [Key Concepts](key_concepts)
+    - [Key Concepts](server_key_concepts)
     - [System Design](system_design)
     - [The Game Engine](the_game_engine)
   - [Backend Services](backend_intro)
