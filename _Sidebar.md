@@ -1,21 +1,21 @@
-  - [Code Over Time](./Home)
+  - # [Code Over Time](./Home)
   - [Curriculum](./curriculum)
   - Software Engineering Internship
-    - [Overview](./internship.md)
+    - [Overview](./internship)
     - Getting Set Up
       - [Introduction](./setup_index)
       - Dev Environment
-        - [Overview](./env_intro.md)
-        - [Linux](./linux.md)
-        - [Windows](./windows.md)
-        - [OSX](./osx.md)
-        - [Testing your setup](./testing_your_setup.md)
+        - [Overview](./env_intro)
+        - [Linux](./linux)
+        - [Windows](./windows)
+        - [OSX](./osx)
+        - [Testing your setup](./testing_your_setup)
       - Project Setup:
-        - [Varcade Games](vcg_intro.md)
-        - [Get the code](get_the_code.md)
-        - [Running Varcade Games](running_vcg.md)
-        - [Adding a game](setup_adding_a_game.md)
-      - [Next Steps](setup_next_steps.md)
+        - [Varcade Games](vcg_intro)
+        - [Get the code](get_the_code)
+        - [Running Varcade Games](running_vcg)
+        - [Adding a game](setup_adding_a_game)
+      - [Next Steps](setup_next_steps)
     - Onboarding:
       - Introduction: internship/onboarding/index.md
       - Varcade Games:
