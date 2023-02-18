@@ -1,6 +1,6 @@
 # Introduction
 
-![Screenshot](img/varcade_games_screen.png)
+![Screenshot](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/varcade_games_screen.png)
 
 `Varcade Games` is an on-line gaming portal. 
 

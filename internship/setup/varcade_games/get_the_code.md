@@ -56,7 +56,7 @@ To create a fork you need to open up the project [repository in Github](https://
 
 On the project page you will find a 'Fork' button at the top right of the screen:
 
-![Github UI](img/fork_github.png)
+![Github UI](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/fork_github.png)
 
 Click that button to have Github create a copy of the repo. That copy will be stored under *your* account.
 
@@ -72,7 +72,7 @@ This will create a new directory called `varcade_games` in your current director
 
 Github will also provide a handy link for you to clone if you select the `Code` button from the UI:
 
-![Github UI](img/clone_github.png)
+![Github UI](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/clone_github.png)
 
 !!! info
     You can make your project private in the settings screen, which would mean that only you can view and make changes to it. If you do this you will need to set up SSH keys to privately manage the repo. Github provides documentation on how to do this.

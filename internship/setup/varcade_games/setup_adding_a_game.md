@@ -6,7 +6,7 @@ You should be greeted by a login page. Use the credentials that you provided in 
 
 Once logged in you should see a menu that looks like this:
 
-![Varcade Games Admin panel](img/admin_panel.png)
+![Varcade Games Admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/admin_panel.png)
 
 Click the `add` link under the `GAMES` category. 
 
@@ -39,15 +39,15 @@ In VSCode you can right click the image and select `reveal in file explorer`. Th
 
 At the top of the window is a path to the file:
 
-![Screenshot of Windows file explorer](img/access_exrps_cover_from_ubuntu_unhighlighted.jpg)
+![Screenshot of Windows file explorer](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/access_exrps_cover_from_ubuntu_unhighlighted.jpg)
 
 Once you click the path it will turn into a text field that you can copy and paste:
 
-![Screenshot of Windows file explorer](img/access_exrps_cover_from_ubuntu_highlighted.jpg)
+![Screenshot of Windows file explorer](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/access_exrps_cover_from_ubuntu_highlighted.jpg)
 
 Copy that path and then select the `browse` button in the admin interface. You can now paste the image page in the upload window that pops up and select the desired file:
 
-![Screenshot of the Varcade Games admin interface](img/upload_exrps_cover_art.png)
+![Screenshot of the Varcade Games admin interface](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/upload_exrps_cover_art.png)
 
 Hit the save button and you're done.
 

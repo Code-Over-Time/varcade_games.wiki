@@ -56,7 +56,7 @@ On Windows it's worth double checking our Docker settings. Open Docker and open 
 
 Make sure that `Ubuntu-20.04` is checked in the `Enable integration with additional distros` section:
 
-![Docker for Windows settings](img/docker_for_win_enable_ubuntu.jpg)
+![Docker for Windows settings](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/docker_for_win_enable_ubuntu.jpg)
 
 ***
 
@@ -102,7 +102,7 @@ Next run:
 
 You will see some output like this:
 
-![Database migration output](img/game_portal_migrate_output.png)
+![Database migration output](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/game_portal_migrate_output.png)
 
 Next run:
 
