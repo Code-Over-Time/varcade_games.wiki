@@ -1,5 +1,5 @@
   - [Code Over Time]()
-  - [Curriculum](curriculum.md)
+  - [Curriculum](./curriculum)
   - Software Engineering Internship
     - [Overview](internship/internship.md)
     - Getting Set Up
