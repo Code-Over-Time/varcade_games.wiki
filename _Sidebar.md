@@ -22,40 +22,33 @@
     - [Adding a game](setup_adding_a_game)
   - [Next Steps](setup_next_steps)
 
-### Onboarding
-  - Introduction: internship/onboarding/index.md
-  - Varcade Games:
-    - Introduction: internship/onboarding/varcade_games/intro_client.md
-    - System Architecture: internship/onboarding/varcade_games/system_architecture.md
-    - Reverse Engineering: internship/onboarding/varcade_games/reverse_engineering.md
-    - Making Changes: internship/onboarding/varcade_games/making_changes.md
-    - Tests and Linters: internship/onboarding/varcade_games/tests_and_linters.md
-  - Plugging in games:
-    - Introduction: internship/onboarding/varcade_games/intro_server.md
-    - The Admin panel: internship/onboarding/varcade_games/admin.md
-    - Embedding games: internship/onboarding/varcade_games/embedding_games.md
-    - The Matchmaker: internship/onboarding/varcade_games/matchmaker.md
-  - The Game Client:
-    - Introduction: internship/onboarding/rps_game/intro.md
-    - Working with Rock Paper Scissors Apocalypse: internship/onboarding/rps_game/working_with_the_game.md
-    - Key Concepts: internship/onboarding/rps_game/key_concepts.md
-    - Single player: internship/onboarding/rps_game/single_player_mode.md
-    - The Game Engine: internship/onboarding/rps_game/the_game_engine.md
-    - Game Design: internship/onboarding/rps_game/game_design.md
-  - The Game Server:
-    - Introduction: internship/onboarding/rps_game_server/intro.md
-    - Playing with Others: internship/onboarding/rps_game_server/playing_with_others.md
-    - Key Concepts: internship/onboarding/rps_game_server/key_concepts.md
-    - System Design: internship/onboarding/rps_game_server/system_design.md
-    - The Game Engine: internship/onboarding/rps_game_server/the_game_engine.md
-  - Backend Services:
-    - Introduction: internship/onboarding/backend/intro.md
-    - The Matchmaker: internship/onboarding/backend/matchmaker.md
-    - Working with the Matchmaker: internship/onboarding/backend/working_with_matchmaker.md
-    - The Workers: internship/onboarding/backend/workers.md
-    - The Stats Tracker: internship/onboarding/backend/stats_tracker.md
-  - Instrumentation:
-    - Introduction: internship/onboarding/instrumentation/intro.md
-    - Setting up Grafana: internship/onboarding/instrumentation/grafana.md
-    - Running a load test: internship/onboarding/instrumentation/load_test.md
-  - Next Steps: internship/onboarding/closing_words.md
+-[Onboarding](onboarding_intro)
+  - [Varcade Games](intro_client)
+    - [System Architecture](system_architecture)
+    - [Reverse Engineering](reverse_engineering)
+    - [Making Changes](making_changes)
+    - [Tests and Linters](tests_and_linters)
+  - [Plugging in games](intro_server)
+    - [The Admin panel](admin)
+    - [Embedding games](embedding_games)
+    - [The Matchmaker](matchmaker)
+  - [The Game Client](rps_intro)
+    - [Working with Rock Paper Scissors Apocalypse](working_with_the_game)
+    - [Key Concepts](key_concepts)
+    - [Single player](single_player_mode)
+    - [The Game Engine](the_game_engine)
+    - [Game Design](game_design)
+  - [The Game Server](gs_intro)
+    - [Playing with Others](playing_with_others)
+    - [Key Concepts](key_concepts)
+    - [System Design](system_design)
+    - [The Game Engine](the_game_engine)
+  - [Backend Services](backend_intro)
+    - [The Matchmaker](matchmaker)
+    - [Working with the Matchmaker](working_with_matchmaker)
+    - [The Workers](workers)
+    - [The Stats Tracker](stats_tracker)
+  - [Instrumentation](instr_intro)
+    - [Setting up Grafana](grafana)
+    - [Running a load test](load_test)
+  - [Next Steps:](closing_words)
