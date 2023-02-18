@@ -11,14 +11,12 @@
 ### Getting Set Up
     
 - [Introduction](./setup_index)
-  - Dev Environment
-    - [Overview](./env_intro)
+  - [Dev Environment](./env_intro)
     - [Linux](./linux)
     - [Windows](./windows)
     - [OSX](./osx)
     - [Testing your setup](./testing_your_setup)
-  - Project Setup:
-    - [Varcade Games](vcg_intro)
+  - [Project Setup](vcg_intro)
     - [Get the code](get_the_code)
     - [Running Varcade Games](running_vcg)
     - [Adding a game](setup_adding_a_game)
