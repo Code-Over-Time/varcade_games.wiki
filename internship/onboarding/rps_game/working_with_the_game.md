@@ -1,4 +1,4 @@
-![Screenshot of admin panel](img/character_select.png)
+![Screenshot of admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/character_select.png)
 
 ## Phaser
 
@@ -55,7 +55,7 @@ Open up your browser and navigate to `localhost:8090`.
 
 You should be greeted by this page:
 
-![Screenshot of admin panel](img/test_client.png)
+![Screenshot of admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/test_client.png)
 
 What we've done is basically set up a dev server that hosts the game client so that we can play and work on the game without needing to run the whole Varcade Games stack. Our game can be built and played completely in isolation - which makes our lives a bit easier by allowing us to do more of that 'hot reloading' we saw earlier when working on the game portal.
 
@@ -101,7 +101,7 @@ Open up `game_rps/client/src/index.js` and comment out the second import like so
 
 Now open up your browser again. Everything should be broken, meaning you are left with a more or less blank screen:
 
-![Screenshot of admin panel](img/test_client_error.png)
+![Screenshot of admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/test_client_error.png)
 
 To understand what is going on here we need to open up the browser console again. You should see an error log that looks like this:
 

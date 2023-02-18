@@ -1,4 +1,4 @@
-![Screenshot of the in game fight scene](img/fight_scene.png)
+![Screenshot of the in game fight scene](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/fight_scene.png)
 
 ## Working with Phaser
 
@@ -6,7 +6,7 @@ Phaser is a 2d graphics engine and does not come with any fancy UI or layout fun
 
 With Phaser we're 2d graphics land, which means a Cartesian plane and a X/Y coordinates. 
 
-![Image of a 2d x/y coordinate plane](img/coordinate_system.png)
+![Image of a 2d x/y coordinate plane](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/coordinate_system.png)
 
 The top left hand corner of the game is point X=0, Y=0. 
 
@@ -52,7 +52,7 @@ The only bits that might be unfamiliar are `originX` and `originY`. And you will
 
 When positioning an object in 2d space you can specify the coordinates relative to some point on the object... this is a lot easier to explain with a diagram:
 
-![Visual representation of Origin coordinates](img/origin_coords.png)
+![Visual representation of Origin coordinates](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/origin_coords.png)
 
 As you can see in the image above, I am describing the position of the images in space relative to a point on the image.
 
@@ -189,7 +189,7 @@ Our layouts are back and really we're just loading a bunch of different assets -
 
 You've already seen one custom component in the form of a `TextButton`. The character select scene has another called `CharacterInfoBox`, which represents the following section of the UI:
 
-![Screenshot of character stats UI from the game](img/character_info_box.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/character_info_box.png)
 
 These custom components can be found in `client/src/ui_elements.js`.
 
@@ -242,7 +242,7 @@ We're telling Phaser to increase the `x` coordinate until it's value is equal to
 
 It looks something like this when laid out on a labelled axis:
 
-![Screenshot of character stats UI from the game](img/tween_character.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/coordinate_system.png/img/tween_character.png)
 
 In our example the Aruka's initial coordinates are:
 
@@ -362,7 +362,7 @@ Once a `spec` has been set we are free to go ahead and render the character that
 
 ## The fight scene
 
-![Screenshot of the in game fight scene](img/fight_scene_2.png)
+![Screenshot of the in game fight scene](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/fight_scene_2.png)
 
 The fight scene is where all of the action happens, so unsurprisingly it is the most complicated scene in the game.
 

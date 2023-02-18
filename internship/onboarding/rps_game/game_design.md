@@ -24,7 +24,7 @@ Once you're at the character select screen you have a decision to make - what ch
 
 I wanted to add a element to strategy and tactics to the game, so each character has some strengths and weaknesses.
 
-![Screenshot of character stats UI from the game](img/character_info_box.png)
+![Screenshot of character stats UI from the game](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/character_info_box.png)
 
 The way this works is as follows:
 

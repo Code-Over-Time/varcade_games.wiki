@@ -2,7 +2,7 @@ Before we jump too deep into the code, let's first go through some concepts and 
 
 ## Phaser
 
-![Phaser 3 Logo](img/phaser_logo.png)]
+![Phaser 3 Logo](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/phaser_logo.png)]
 
 The first thing you should do before looking at the game code is head over to [phaser.io](https://phaser.io/) and checking out the game engine we'll be using.
 

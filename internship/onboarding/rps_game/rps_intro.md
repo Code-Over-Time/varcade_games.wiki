@@ -1,6 +1,6 @@
 # Rock Paper Scissors Apocalypse
 
-![Screenshot of admin panel](img/title_screen.png)
+![Screenshot of admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/rps_game/img/title_screen.png)
 
 Hopefully by now you've played (and hopefully enjoyed playing) Rock Paper Scissors Apocalypse.
 

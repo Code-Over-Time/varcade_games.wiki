@@ -2,7 +2,7 @@
 
 Before we dig into the details of how games are loaded via the web UI, let's have a look at the process from a high level.
 
-![Screenshot of admin panel](img/embedding_games_flow.png)
+![Screenshot of admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/embedding_games_flow.png)
 
 Take a second to digest that image.
 
@@ -27,7 +27,7 @@ Taking this step by step, the following is happening:
 
 ## The Games API
 
-If you've already been exploring the `networking` section of the [browser dev tools](/varcade_games/reverse_engineering/) then you may have already seen this request:
+If you've already been exploring the `networking` section of the [browser dev tools](reverse_engineering) then you may have already seen this request:
 
 ```
 Request URL: http://api.varcade.local:8000/games/v1/games/
@@ -66,7 +66,7 @@ Secondly, there are a couple of URLs in there.
 * http://api.varcade.local:8000/media/images/exrps_banner.jpg
 * http://api.varcade.local:8000/media/stats_config/exrps_stats.json
 
-Remember the Django [settings file](/varcade_games/admin/#the-setting-file) from the previous section on the Admin Panel?
+Remember the Django [settings file](admin/#the-setting-file) from the previous section on the Admin Panel?
 
 This is our `MEDIA_ROOT`.
 
