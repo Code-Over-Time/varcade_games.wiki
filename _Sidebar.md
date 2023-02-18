@@ -1,5 +1,5 @@
-  - [Welcome] (index.md)
-  - [Curriculum] (curriculum.md)
+  - [Welcome](index.md)
+  - [Curriculum](curriculum.md)
   - Software Engineering Internship
     - [Overview](internship/internship.md)
     - Getting Set Up
