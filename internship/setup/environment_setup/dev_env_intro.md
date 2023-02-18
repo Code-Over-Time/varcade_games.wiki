@@ -1,6 +1,6 @@
 # Introduction
 
-![screen shot of Varcae Games processes running in a terminal](img/vcg_ps.png)
+![screen shot of Varcae Games processes running in a terminal](vcg_ps.png)
 
 A Varcade Games development stack can be set up on Windows, Linux or MacOS. 
 
