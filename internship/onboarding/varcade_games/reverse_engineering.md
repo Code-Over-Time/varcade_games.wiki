@@ -27,7 +27,7 @@ Once you've arrived at the games page do the following:
 
 You should see something like this:
 
-![Browser Inspection Tools](img/inspect.png)
+![Browser Inspection Tools](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/inspect.png)
 
 You have just opened the built-in web browser dev tools. As the name suggests, this is a set of tools for developers. Depending on the browser you are using this may look different, but most of the popular browsers these days have more or less the same options available.
 
@@ -54,7 +54,7 @@ So let's play with it.
 
 Left-click on the body tag. In the styles section of your dev tools you should now see some style information for the body of our webpage.
 
-![Browser Inspection Tools](img/vcg_body_style.png)
+![Browser Inspection Tools](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/vcg_body_style.png)
 
 Notice that if you uncheck the `background` entry, the page background turns white.
 
@@ -90,7 +90,7 @@ The page inspector is great for understanding the layout and styling of any give
 
 Saying pages are 'active' means that there is some Javascript running somewhere - and where there are scripts running we need logs to understand what the hell is going on.
 
-![Browser Inspection Tools](img/vcg_rpsa_console.png)
+![Browser Inspection Tools](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/vcg_rpsa_console.png)
 
 Along the top of the dev tools section of your browser window there should be a 'Console' tab. Whenever you write some Javascript for a browser and write to the console it shows up here. So for example
 
@@ -133,7 +133,7 @@ You don't need to understand any of these logs just yet, but you need to know th
 
 The final section of the browser dev tools we're going to look at here is the **Network** section:
 
-![Browser Inspection Tools](img/vcg_network_inspect.png)
+![Browser Inspection Tools](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/vcg_network_inspect.png)
 
 Again this may look slightly different in your browser, but the concepts are all the same.
 
@@ -151,7 +151,7 @@ In the table of requests we can also see the `Status` of the request, the `Type`
 
 If you click on any one of the requests you will get a lot more information about it:
 
-![Browser Inspection Tools](img/vcg_network_request.png)
+![Browser Inspection Tools](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/vcg_network_request.png)
 
 The request in the image above is the request to fetch the actual game code for Rock Paper Scissors Apocalypse. Have a look at the request URL. It is `http://localhost:8090/main.js`. Is this URL familiar for any reason?
 

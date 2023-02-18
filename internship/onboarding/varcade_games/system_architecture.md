@@ -4,7 +4,7 @@ At this point you should have your local development environment all set up and 
 
 So let's have a look at the big picture - what's actually going on behind the scenes.
 
-![System Architecture Entity Diagram](img/system_architecture.png)
+![System Architecture Entity Diagram](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/system_architecture.png)
 
 In the above diagram I have colored all of the components that make up Varcade Games in grey. 
 
@@ -90,7 +90,7 @@ In case you've never seen a sequence diagram before, they are essentially just a
 
 For example, here is a very basic sequence diagram that shows the interactions between a customer and a cashier when buying a loaf of bread:
 
-![Basic sequence diagram example](img/sequence_diagram_basics.png)
+![Basic sequence diagram example](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/sequence_diagram_basics.png)
 
 What a pleasant and polite interaction it was too.
 
@@ -113,7 +113,7 @@ In the below sequence diagram we have 4 entities:
 * **Stats Tracker Server** - This is the `server` that manages leaderboards and player stats for our games
 * **File Server** - This is a basic server that serves files
 
-![User flow sequence diagram](img/basic_user_flow.png)
+![User flow sequence diagram](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/basic_user_flow.png)
 
 This diagram is showing us the most basic interaction that a user will have with Varcade Games.
 

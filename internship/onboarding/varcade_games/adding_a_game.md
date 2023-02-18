@@ -34,15 +34,15 @@ In VSCode you can right click the image and select `reveal in file explorer`. Th
 
 At the top of the window is a path to the file:
 
-![Screenshot of the Varcade Games admin interface](/img/access_exrps_cover_from_ubuntu_unhighlighted.png)
+![Screenshot of the Varcade Games admin interface](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games//img/access_exrps_cover_from_ubuntu_unhighlighted.png)
 
 Once you click the path it will turn into a text field that you can copy and paste:
 
-![Screenshot of the Varcade Games admin interface](/img/access_exrps_cover_from_ubuntu_highlighted.png)
+![Screenshot of the Varcade Games admin interface](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games//img/access_exrps_cover_from_ubuntu_highlighted.png)
 
 Copy that path and then select the `browse` button in the admin interface. You can now paste the image page in the upload window that pops up:
 
-![Screenshot of the Varcade Games admin interface](/img/upload_exrps_cover_art.png)
+![Screenshot of the Varcade Games admin interface](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games//img/upload_exrps_cover_art.png)
 
 Hit the save button and you're done.
 

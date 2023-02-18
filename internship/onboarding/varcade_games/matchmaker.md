@@ -85,7 +85,7 @@ So what the game client does is call `window.getMatchmaker()`, and if a player s
 
 The whole thing looks something like this:
 
-![Screenshot of admin panel](img/vcg_matchmaker_flow.png)
+![Screenshot of admin panel](https://github.com/Code-Over-Time/varcade_games/wiki/internship/onboarding/varcade_games/img/vcg_matchmaker_flow.png)
 
 It's worth spending a minute going through this diagram.
 
