@@ -33,7 +33,7 @@ A way for you to get real hands-on experience, on a real product.
 
 ### Varcade Games
 
-![Collage of screenshots](https://github.com/Code-Over-Time/website/blob/main/docs/img/project_desktop.png)
+![Collage of screenshots](https://github.com/Code-Over-Time/varcade_games/wiki//img/project_desktop.png)
 
 Varcade Games is that real world product.
 
@@ -49,7 +49,7 @@ You also need to get creative. Where there are games there are graphics, music a
 
 ### The Tech
 
-![Icons for various tech topics](https://github.com/Code-Over-Time/website/blob/main/docs/img/tech_list.png)
+![Icons for various tech topics](https://github.com/Code-Over-Time/varcade_games/wiki/img/tech_list.png)
 
 In order to work on this project we’ll primarily use Python and JavaScript.
 
@@ -130,7 +130,7 @@ After that I became lead server engineer on their next title, and global hit mob
 
 Throughout that journey I’ve done a bit of everything. Client and server side development. Build, deployment and operations. Product and game design. Built teams, planned work and coached engineers. I’ve also accidentally nuked live databases and done some horribly hacky things during crisis moments running live services. 
 
-![Me with the DIGIT team in the early days of the company](https://github.com/Code-Over-Time/website/blob/main/docs/img/digit_team.jpeg)
+![Me with the DIGIT team in the early days of the company](https://github.com/Code-Over-Time/varcade_games/wiki/img/digit_team.jpeg)
 
 Over the years I’ve become increasingly interested in training. More specifically: effective training.
 
