@@ -1,109 +1,118 @@
-# Running The Project
+# Get the code
 
-First things first, we need to get our hands on the code.
+All of the code for Varcade Games is available via Github, meaning it is available to you right now!
+
+Open up your terminal. If you're running Windows this will be the Ubuntu terminal that we created in the Windows setup (you can open it by typing Ubuntu in your search bar).
 
 ***
 
-## SSH Keys
+## Forking & Cloning
 
-We will create some SSH keys so that we can pull code securely from Github.
+At this point you have two options:
 
-From the home directory of your Ubuntu terminal (you can get there by typing `cd ~/` in the Ubuntu terminal and hitting return), run the following command to create some SSH keys (replacing the email address here with your own):
+1. Fork the repo
+2. Clone the repo
 
-```
-ssh-keygen -t ed25519 -C john.doe@foo.com
-```
+`Forking` the repo means you'll create your own copy of the entire codebase within Github.
 
-You will then be prompted to to select a directory and a passphrase. You can just hit `return` twice to accept the defaults. 
+This is worth doing if you plan to plan to actively work on Varcade Games and want to save any changes you make to the code.
 
-The output from this process should look something like this:
+You will have your own space to work on - you will own it.
 
-```
- ✘ kev  ~  ssh-keygen -t ed25519 -C john.doe@foo.com
-Generating public/private ed25519 key pair.
-Enter file in which to save the key (/home/kev/.ssh/id_ed25519):
-Created directory '/home/kev/.ssh'.
-Enter passphrase (empty for no passphrase):
-Enter same passphrase again:
-Your identification has been saved in /home/kev/.ssh/id_ed25519
-Your public key has been saved in /home/kev/.ssh/id_ed25519.pub
-The key fingerprint is: <REDACTED> john.doe@foo.com
+`Cloning` creates a copy of the codebase on your local machine. You will not be able to push changes back to the main repository, but you can make whatever changes you want locally.  
 
-The key's randomart image is:
-+--[ED25519 256]--+
-|          o.o+O@#|
-<<    snipped    >>
-|                 |
-+----[SHA256]-----+
+I recommend forking Varcade Games. It takes zero effort and you will end up with your own copy of the code that evolves over time. It also makes it easier for you to keep your changes safe and backed up in Github.
 
-```
+***
 
-Next we need to attach the pubic SSH key that we just generated to our Github account. Run the following command in your Ubuntu terminal:
+## Local Setup
 
-```
-cat ~/.ssh/id_ed25519.pub
-```
+Before we fork or clone anything, we should organize our local environment a bit.
 
-The output of the command will look something like:
+First, create a directory to put all of the code in:
 
-```
-ssh-ed25519 AAAAC3NzaC1lZLI1TTE5AAAAIK0wmN/Cr3JXqmLW7u+g9pTh+wyqDHpSQEISczXkBx9q john.doe@foo.com
-```
-
-Copy that line, we will use it in the next step.
-
-Open your github account and go to Your Profile (Icon at the top right of the screen) > Settings > SSH and GPG keys.
-
-Click the `New SSH Key` button. Give your SSH key a name that helps you understand what machine this key belongs to and then paste in the output from the previous command (your ssh key output).
-
-## Downloading the code
-
-Now we can get the code. Head back over to your Ubuntu terminal and create a new directory for your code:
-
-```
+```bash
 cd ~/
 mkdir code
 cd code
 ```
 
-The clone all of the required repos using the following commands:
+!!! Info
+    The above commands should be run in your terminal. So in Windows you should be running this from your Linux app. For Linux and MacOS you can use your standard terminal.
 
-```
-git clone git@github.com:theblacknight/build_tools.git
-git clone git@github.com:theblacknight/website.git
-git clone git@github.com:theblacknight/matchmaker.git
-git clone git@github.com:theblacknight/stats_tracker.git
-git clone git@github.com:theblacknight/game_rps.git
+The above is three distinct commands:
+
+1. `cd ~/` - This **C**hanges **D**irectory to your home directory, which is represented by `~/`
+2. `mkdir code` - This create a new directory named `code`
+3. `cd code` - This **C**hanges **D**irectory to your new directory
+
+Next we will use Git - our **Source Control Management** software of choice to actually download the code.
+
+***
+
+## Forking
+
+To create a fork you need to open up the project [repository in Github](https://github.com/Code-Over-Time/varcade_games.git).
+
+On the project page you will find a 'Fork' button at the top right of the screen:
+
+![Github UI](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/fork_github.png)
+
+Click that button to have Github create a copy of the repo. That copy will be stored under *your* account.
+
+*This is the project you will be working on from here on out.* 
+
+Once that's done you can head back over to your terminal and clone your repo to your local machine with the following command:
+
+```bash
+git clone https://github.com/<your user name>/varcade_games.git
 ```
 
-If you entered a passphrase for your SSH key you will need to enter it now. The output will look something like this:
+This will create a new directory called `varcade_games` in your current directory and that directory contains all of the code.
 
+Github will also provide a handy link for you to clone if you select the `Code` button from the UI:
+
+![Github UI](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/clone_github.png)
+
+!!! info
+    You can make your project private in the settings screen, which would mean that only you can view and make changes to it. If you do this you will need to set up SSH keys to privately manage the repo. Github provides documentation on how to do this.
+
+***
+
+## Cloning
+
+To simply clone the main code repositories, copy and run the following command in your terminal:
+
+```bash
+git clone https://github.com/Code-Over-Time/varcade_games.git
 ```
- kev  ~/code  git clone git@github.com:theblacknight/build_tools.git
-Cloning into 'build_tools'...
-The authenticity of host 'github.com (140.82.121.4)' can't be established.
-RSA key fingerprint is SHA256:nThbg6kXUpJWGl7E1IGOCspRomTxdCARLviKw6E5SY8.
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Warning: Permanently added 'github.com,140.82.121.4' (RSA) to the list of known hosts.
-Enter passphrase for key '/home/kev/.ssh/id_ed25519':
-remote: Enumerating objects: 356, done.
-remote: Counting objects: 100% (356/356), done.
-remote: Compressing objects: 100% (178/178), done.
-remote: Total 356 (delta 247), reused 268 (delta 161), pack-reused 0
-Receiving objects: 100% (356/356), 62.04 KiB | 577.00 KiB/s, done.
-Resolving deltas: 100% (247/247), done.
-```
+
+This will create a new directory called `varcade_games` in your current directory and that directory contains all of the code.
+
+That's it.
+
+***
 
 ## Working with the code
 
-#### !! Windows Specific
+Now that you've got the code on your computer you are ready to start working with it.
 
-Once all of the projects are cloned you can do something pretty cool. Run the following command:
+You can use the editor/IDE of your choice, I won't judge. I used Sublime text and Vim to write all of this code. VSCode is popular with a lot of developers and is probably a good choice if you don't already have a preferred setup.
 
-```
+#### On Windows
+
+Once the project is cloned you can do something pretty cool on Windows. 
+
+Run the following command from your Ubuntu terminal (from the same directory you ran the `clone` command):
+
+```bash
 code .
 ```
 
-This is a special program in the Windows Ubuntu distro that will open up VSCode on your local machine, but connect it to the Ubuntu instance so that you can modify the code that we just cloned directly from Windows!
+This is a special program in the Windows Ubuntu app that will open up VSCode (we installed this on a previous step) on your local machine, but connect it to the Ubuntu instance so that you can modify the code that we just cloned directly from Windows!
+
+***
 
 Feel free to explore the code for a while before proceeding. There are detailed README files in each project folder and in all first level sub-folders that should help you understand what each of the different pieces is doing. 
+
+Once you're ready to run the actual project, move on to the next section.
