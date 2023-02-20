@@ -41,7 +41,7 @@ Make sure docker is running (in Windows). Open Docker and open the setting scree
 
 Make sure that `Ubuntu-20.04` is checked in the `Enable integration with additional distros` section:
 
-![Docker for Windows settings](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/docker_for_win_enable_ubuntu.png)
+![Docker for Windows settings](https://github.com/Code-Over-Time/varcade_games/wiki/internship/setup/varcade_games/img/docker_for_win_enable_ubuntu.jpg)
 
 ***
  
