@@ -15,8 +15,10 @@ First type `vim .env.local` in your terminal and hit `return`. This will result 
 Next press `i` to enter insert mode and then type the following line:
 
 ```
-ENV_CODE_OVER_TIME_ROOT=/home/<your user name here>/code
+ENV_CODE_OVER_TIME_ROOT=/home/<your user name here>/code/varcade_games
 ```
+
+Note: This is the 'path' to your code. It's how the build system knows where everything is - make sure this matches the exact path to where you cloned the varcade_games repo.
 
 Then press the `esc` key and type `:wq` and hit `return`
 
