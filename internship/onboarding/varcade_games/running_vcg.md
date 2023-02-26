@@ -95,9 +95,13 @@ You will need to follow a few steps to create your admin user account for managi
 
 We have one final thing to do - that is set up our local networking environment.
 
+## Connecting to Varcade Games
+
+### On Windows
+
 Open `notepad` as administrator.
 
-The select `File > Open` and navigate to `C:\Windows\System32\drivers\etc\` and open the file called `hosts`. The directory may appear empty, so be sure to select `all files` from the drop down at the bottom right that says `text files`. 
+Then select `File > Open` and navigate to `C:\Windows\System32\drivers\etc\` and open the file called `hosts`. The directory may appear empty, so be sure to select `all files` from the drop down at the bottom right that says `text files`. 
 
 Add the following line to the bottom of the file:
 
@@ -107,8 +111,26 @@ Add the following line to the bottom of the file:
 
 Save and close notepad.
 
+### On Linux / MacOS
+
+Add the following line to the bottom of `/etc/hosts`:
+
+```bash
+127.0.0.1   varcade.local api.varcade.local games.varcade.local matchmaker.varcade.local rps.varcade.local
+```
+
+The following command will take care of that for you:
+
+```bash
+echo "127.0.0.1   varcade.local api.varcade.local games.varcade.local matchmaker.varcade.local rps.varcade.local" | sudo tee -a /etc/hosts
+```
+
+### Viewing the site
+
 Now, if you point your browser at `localhost:8002` you should arrive at the landing page for `Varcade Games`.
 
 You can log in with the username and password you entered in the previous step when you ran `./manage.py createsuperuser`.
 
-Unfortunately there won't be much to see. We need to add game.
+Unfortunately there won't be much to see. 
+
+We need to add game...
